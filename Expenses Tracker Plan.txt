@@ -1,0 +1,20 @@
+🔴 High Priority — Core Functionality
+
+- Connect to Java backend — replace the hardcoded SAMPLE_DATA with real API calls (fetch/axios) to your Spring Boot REST endpoints
+- MySQL persistence — transactions currently live only in React state and reset on refresh; wire up a database so data is saved permanently
+- Edit transaction — there's add and delete but no way to edit an existing transaction
+- Hompepage
+
+🟡 Medium Priority — User Experience
+
+- User authentication — login/register so each user sees only their own transactions
+Budget limits per category — set a monthly budget (e.g. Food RM500) and show a warning when close to the limit
+Search & filter — filter transactions by category, type (income/expense), or amount range
+Recurring transactions — mark a transaction as recurring (e.g. monthly rent, Netflix) so it auto-populates
+
+🟢 Nice to Have — Polish
+
+Export to CSV/PDF — download monthly transaction report
+Charts/graphs — spending trend line across months
+Notes field — add an optional description to each transaction
+- Dark/light mode toggle
